@@ -4,61 +4,134 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tourna FF - E-Sports Tournament App</title>
-  <meta name="description" content="Tourna FF অ্যাপ ব্যবহার করে নিজের gaming skill কাজে লাগিয়ে daily income শুরু করুন। এখনই app download করুন।" />
-  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      color: #fff;
+      background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .box {
+      background: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      max-width: 800px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .download {
+      background: #ff5e00;
+      color: white;
+    }
+
+    .download:hover {
+      background: #cc4a00;
+    }
+
+    .support {
+      background: #0088cc;
+      color: white;
+    }
+
+    .support:hover {
+      background: #006699;
+    }
+
+    .note {
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
 </head>
+
 <body>
 
-  <div class="overlay"></div>
-
-  <header class="navbar">
-    <div class="logo">Tourna FF</div>
-  </header>
-
-  <main class="hero-section">
-    <div class="content-box">
-      <p class="mini-title">FREE FIRE E-SPORTS TOURNAMENT PLATFORM</p>
+  <div class="container">
+    <div class="box">
 
       <h1>
         আপনি কি একজন E-Sports Player?<br>
         তাহলে বসে না থেকে এখনি নিজের Skill কে কাজে লাগিয়ে ডেইলি ইনকাম শুরু করুন
       </h1>
 
-      <p class="subtext">
+      <p>
         Tourna FF অ্যাপের মাধ্যমে প্রতিদিন টুর্নামেন্টে অংশ নিন, নিজের performance দেখান,
         এবং skill ব্যবহার করে earning শুরু করুন।
       </p>
 
-      <div class="button-group">
-        <a
-          href="YOUR_DIRECT_APK_LINK_HERE"
-          class="btn download-btn"
-          id="downloadBtn"
-          download
+      <div class="buttons">
+
+        <!-- 🔥 Download Button -->
+        <a 
+          href="https://github.com/hyperbd30-cell/tournaff-apk/releases/download/v1.0.0/TournaFF.apk"
+          class="btn download"
         >
           App Download
         </a>
 
-        <a
-          href="https://github.com/hyperbd30-cell/tournaff-apk/releases/download/v1.0.0/TournaFF.apk"
-          class="btn support-btn"
+        <!-- 🔵 Support Button -->
+        <a 
+          href="https://t.me/Turna_FF"
+          class="btn support"
           target="_blank"
-          rel="noopener noreferrer"
         >
           Support
         </a>
+
       </div>
 
-      <div class="notice-box">
-        <p>নোট: Download বাটনে click করলে APK file সরাসরি download শুরু হবে।</p>
+      <div class="note">
+        নোট: Download বাটনে click করলে APK file সরাসরি download শুরু হবে।
       </div>
+
     </div>
-  </main>
+  </div>
 
-  <footer class="footer">
-    <p>© 2026 Tourna FF. All rights reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
